@@ -177,6 +177,7 @@ picture{display:contents}
 .nav a.nav-beta{background:var(--accent);color:var(--accent-ink)}
 .nav a.nav-beta:hover{filter:brightness(1.08);background:var(--accent)}
 .pill .tf-mark{flex:none}
+.pill .am-mark{flex:none}
 .pill.discord{background:#5865F2;color:#fff;border-color:transparent}
 .soon{opacity:.75}
 
