@@ -1,0 +1,245 @@
+{
+ "updated": "2026-12-14",
+ "lists": [
+  {
+   "title": "The 50 Best Albums of 2026: Staff Picks",
+   "outlet": "Billboard",
+   "kind": "albums",
+   "count": 50,
+   "url": "https://www.billboard.com/lists/best-albums-2026/",
+   "words": "2026 year end this year"
+  },
+  {
+   "title": "The 100 Best Songs of 2026: Staff Picks",
+   "outlet": "Billboard",
+   "kind": "songs",
+   "count": 100,
+   "url": "https://www.billboard.com/lists/best-songs-2026/",
+   "words": "2026 year end this year"
+  },
+  {
+   "title": "The 50 Best Albums of 2025",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 50,
+   "url": "https://pitchfork.com/features/lists-and-guides/best-albums-2025/",
+   "words": "2025 year end last year"
+  },
+  {
+   "title": "The 100 Best Songs of 2025",
+   "outlet": "Pitchfork",
+   "kind": "songs",
+   "count": 100,
+   "url": "https://pitchfork.com/features/lists-and-guides/best-songs-2025/",
+   "words": "2025 year end last year"
+  },
+  {
+   "title": "The 50 Best Albums of 2025: Staff Picks",
+   "outlet": "Billboard",
+   "kind": "albums",
+   "count": 50,
+   "url": "https://www.billboard.com/lists/best-albums-2025/",
+   "words": "2025 year end last year"
+  },
+  {
+   "title": "The 100 Best Songs of 2025: Staff Picks",
+   "outlet": "Billboard",
+   "kind": "songs",
+   "count": 100,
+   "url": "https://www.billboard.com/lists/best-songs-2025/",
+   "words": "2025 year end last year"
+  },
+  {
+   "title": "The 50 Best Albums of 2024",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 50,
+   "url": "https://pitchfork.com/features/lists-and-guides/best-albums-2024/",
+   "words": "2024 year end"
+  },
+  {
+   "title": "The 100 Best Songs of 2024",
+   "outlet": "Pitchfork",
+   "kind": "songs",
+   "count": 100,
+   "url": "https://pitchfork.com/features/lists-and-guides/best-songs-2024/",
+   "words": "2024 year end"
+  },
+  {
+   "title": "The 500 Greatest Albums of All Time",
+   "outlet": "Rolling Stone",
+   "kind": "albums",
+   "count": 500,
+   "url": "https://au.rollingstone.com/music/music-lists/best-albums-of-all-time-32520/",
+   "words": "all time classic rock pop"
+  },
+  {
+   "title": "The 500 Greatest Songs of All Time",
+   "outlet": "Rolling Stone",
+   "kind": "songs",
+   "count": 500,
+   "url": "https://www.rollingstone.com/music/music-lists/best-songs-of-all-time-1224767/",
+   "words": "all time classic rock pop"
+  },
+  {
+   "title": "100 Best Albums",
+   "outlet": "Apple Music",
+   "kind": "albums",
+   "count": 100,
+   "url": "https://100best.music.apple.com/us",
+   "words": "all time classic"
+  },
+  {
+   "title": "The 200 Best Albums of the Last 25 Years",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 200,
+   "url": "https://pitchfork.com/projects/peoples-list/",
+   "words": "2000s 2010s readers modern"
+  },
+  {
+   "title": "The 200 Best Albums of the 1980s",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 200,
+   "url": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-1980s/",
+   "words": "1980s decade"
+  },
+  {
+   "title": "The 150 Best Albums of the 1990s",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 150,
+   "url": "https://pitchfork.com/features/lists-and-guides/the-best-albums-of-the-1990s/",
+   "words": "1990s decade"
+  },
+  {
+   "title": "The 200 Best Albums of the 2000s",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 200,
+   "url": "https://pitchfork.com/features/lists-and-guides/7710-the-top-200-albums-of-the-2000s-20-1/",
+   "words": "2000s decade"
+  },
+  {
+   "title": "The 200 Best Albums of the 2010s",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 200,
+   "url": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-2010s/",
+   "words": "2010s decade"
+  },
+  {
+   "title": "The 200 Best Songs of the 2010s",
+   "outlet": "Pitchfork",
+   "kind": "songs",
+   "count": 200,
+   "url": "https://pitchfork.com/features/lists-and-guides/the-200-best-songs-of-the-2010s/",
+   "words": "2010s decade"
+  },
+  {
+   "title": "The 100 Best Rap Albums of All Time",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 100,
+   "url": "https://pitchfork.com/features/lists-and-guides/best-rap-albums-all-time/",
+   "words": "rap hip hop hip-hop"
+  },
+  {
+   "title": "The Best Rap Albums, According to Readers",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 100,
+   "url": "https://pitchfork.com/features/lists-and-guides/the-best-rap-albums-of-all-time-according-to-pitchfork-readers/",
+   "words": "rap hip hop hip-hop readers"
+  },
+  {
+   "title": "The 50 Best Jazz Albums",
+   "outlet": "Jazzfuel",
+   "kind": "albums",
+   "count": 50,
+   "url": "https://jazzfuel.com/best-jazz-albums/",
+   "words": "jazz"
+  },
+  {
+   "title": "Best Jazz Albums of All Time",
+   "outlet": "Album of the Year",
+   "kind": "albums",
+   "count": 99,
+   "url": "https://www.albumoftheyear.org/genre/35-jazz/all/",
+   "words": "jazz"
+  },
+  {
+   "title": "The 25 Best Jazz Fusion Albums",
+   "outlet": "eJazzNews",
+   "kind": "albums",
+   "count": 25,
+   "url": "https://ejazznews.com/features/best-jazz-fusion-albums/",
+   "words": "jazz fusion"
+  },
+  {
+   "title": "The Best Jazz Fusion Albums of All Time",
+   "outlet": "Jazzfuel",
+   "kind": "albums",
+   "count": 11,
+   "url": "https://jazzfuel.com/best-jazz-fusion-albums/",
+   "words": "jazz fusion"
+  },
+  {
+   "title": "The 50 Best Ambient Albums of All Time",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 50,
+   "url": "https://pitchfork.com/features/lists-and-guides/9948-the-50-best-ambient-albums-of-all-time/",
+   "words": "ambient electronic"
+  },
+  {
+   "title": "The 50 Best IDM Albums of All Time",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 50,
+   "url": "https://pitchfork.com/features/lists-and-guides/10011-the-50-best-idm-albums-of-all-time/",
+   "words": "idm electronic"
+  },
+  {
+   "title": "The Best Electronic Dance Music Albums",
+   "outlet": "Album of the Year",
+   "kind": "albums",
+   "count": 100,
+   "url": "https://www.albumoftheyear.org/genre/263-edm/all/",
+   "words": "electronic dance edm"
+  },
+  {
+   "title": "Top Electronic Dance Music Albums",
+   "outlet": "Acclaimed Music",
+   "kind": "albums",
+   "count": 96,
+   "url": "https://www.acclaimedmusic.net/genre/genre17.htm",
+   "words": "electronic dance edm critics"
+  },
+  {
+   "title": "100 Greatest Electronic / Dance Albums",
+   "outlet": "DigitalDreamDoor",
+   "kind": "albums",
+   "count": 100,
+   "url": "https://digitaldreamdoor.com/mobile/dance/albums-electronic-dance.html",
+   "words": "electronic dance"
+  },
+  {
+   "title": "The 30 Best Dream Pop Albums",
+   "outlet": "Pitchfork",
+   "kind": "albums",
+   "count": 30,
+   "url": "https://pitchfork.com/features/lists-and-guides/the-30-best-dream-pop-albums/",
+   "words": "dream pop shoegaze indie"
+  },
+  {
+   "title": "The 50 Greatest Prog Rock Albums",
+   "outlet": "uDiscover Music",
+   "kind": "albums",
+   "count": 50,
+   "url": "https://www.udiscovermusic.com/stories/best-prog-rock-albums/",
+   "words": "prog progressive rock"
+  }
+ ]
+}
