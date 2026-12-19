@@ -3,6 +3,18 @@
 var DISCORD = "https://discord.gg/QUtsNJUvNV";
 
 (function () {
+  // Album Lists: light the step the share film is showing.
+  var film = document.getElementById("lists-film");
+  if (film) {
+    var steps = document.querySelectorAll(".steps.live li");
+    film.addEventListener("timeupdate", function () {
+      var t = film.currentTime;
+      steps.forEach(function (li) {
+        li.classList.toggle("on", t >= +li.getAttribute("data-from") && t < +li.getAttribute("data-to"));
+      });
+    });
+  }
+
   if (DISCORD) {
     document.querySelectorAll("[data-discord]").forEach(function (a) {
       a.href = DISCORD; a.target = "_blank"; a.rel = "noopener";

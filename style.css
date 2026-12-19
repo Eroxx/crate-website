@@ -79,6 +79,20 @@ h2{font-family:var(--display);font-weight:400;font-size:clamp(36px,4.6vw,58px);l
 .devices .phone.moving{flex:0 1 33%;height:auto;display:block}
 .devices.two-phones .phone{flex:0 1 44%}
 .devices.solo .pad{flex:0 1 92%}
+/* Album Lists: the share film big, its steps lighting up as it plays; the iPad below. */
+.devices.solo-phone .phone.moving.big{flex:0 1 auto;width:min(340px,100%)}
+.lists-play{margin-top:clamp(36px,5vw,64px)}
+.lists-play h3{font-family:var(--display);font-size:clamp(24px,2.4vw,30px);line-height:1.15;margin:0 0 14px}
+.steps.live{flex-direction:column;flex-wrap:nowrap;gap:6px;margin:18px 0 0}
+.steps.live li{align-items:flex-start;display:grid;grid-template-columns:28px 1fr;column-gap:12px;padding:10px 12px;border-radius:14px;font-weight:400;transition:background .3s}
+.steps.live li::before{grid-row:span 2;width:28px;height:28px;font-size:14px;opacity:.45;transition:opacity .3s}
+.steps.live li strong{font-weight:700}
+.steps.live li span{color:var(--ink-2);font-size:15px;line-height:1.4}
+.steps.live li.on{background:var(--paper)}
+.steps.live li.on::before{opacity:1}
+.steps{list-style:none;counter-reset:step;padding:0;margin:4px 0 18px;display:flex;flex-wrap:wrap;gap:8px 22px}
+.steps li{counter-increment:step;display:flex;align-items:center;gap:8px;font-weight:600}
+.steps li::before{content:counter(step);display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;font-weight:700;flex:none}
 .devices video.pad{height:auto;display:block}
 
 /* Clerk request card */
